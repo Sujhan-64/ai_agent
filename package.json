@@ -1,0 +1,14 @@
+{
+  "dependencies": {
+    "@genkit-ai/googleai": "^1.15.5",
+    "dotenv": "^17.2.1",
+    "genkit": "^1.15.5"
+  },
+  "devDependencies": {
+    "tsx": "^4.20.3",
+    "typescript": "^5.9.2"
+  },
+  "scripts": {
+    "genkit:ui": "genkit start -- npx tsx --watch src/index.ts"
+  }
+}
